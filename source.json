@@ -1,0 +1,40 @@
+{
+  "name": "LearnHarness",
+  "identifier": "io.github.tobiazi.learnharness.source",
+  "sourceURL": "https://raw.githubusercontent.com/Tobiazi/learnharness-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Tobiazi/learnharness-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "LearnHarness",
+      "bundleIdentifier": "io.github.tobiazi.learnharness",
+      "developerName": "Tobiazi",
+      "subtitle": "Your LearnHarness server on the phone",
+      "localizedDescription": "Shows your own LearnHarness server full screen. Lessons, the knowledge graph and the teacher all run on the server, so every device sees the same sessions.",
+      "iconURL": "https://raw.githubusercontent.com/Tobiazi/learnharness-releases/main/icon.png",
+      "tintColor": "2E3A8C",
+      "category": "education",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-10T15:44:21Z",
+          "localizedDescription": "LearnHarness 0.1.0 (build 2)",
+          "downloadURL": "https://raw.githubusercontent.com/Tobiazi/learnharness-releases/main/ipa/LearnHarness-0.1.0-2.ipa",
+          "size": 124519,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-10T15:44:21Z",
+      "versionDescription": "LearnHarness 0.1.0 (build 2)",
+      "downloadURL": "https://raw.githubusercontent.com/Tobiazi/learnharness-releases/main/ipa/LearnHarness-0.1.0-2.ipa",
+      "size": 124519
+    }
+  ],
+  "news": []
+}
